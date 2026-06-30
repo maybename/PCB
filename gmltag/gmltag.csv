@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"BT1","1","Battery_Cell","","","","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","~"
+"BZ1","1","Buzzer","","","","Buzzer_Beeper:Buzzer_12x9.5RM7.6","~"
+"C1,C2","2","C","","","","Capacitor_THT:C_Radial_D6.3mm_H5.0mm_P2.50mm","~"
+"D1","1","LED","","","","LED_THT:LED_D3.0mm_Clear","~"
+"J5","1","Conn_01x03_Pin","","","","Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical","~"
+"R1,R2,R3,R4,R5","5","R","","","","Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal","~"
+"U2","1","TLC555xP","","","","Package_DIP:DIP-8_W7.62mm","http://www.ti.com/lit/ds/symlink/tlc555.pdf"
